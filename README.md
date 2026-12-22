@@ -1,63 +1,20 @@
-<a href="https://github.com/Abhay-coding?tab=repositories">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-dark.svg" width="100%" alt="Abhay Kumar. I write desktop software in Rust and train models in PyTorch. A search bar types queries and my matching repositories light up.">
-  </picture>
-</a>
+<p align="center"><a href="https://github.com/Abhay-coding?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="assets/roof-day.svg"><img src="assets/roof-night.svg" width="100%" align="top" alt="Abhay Kumar, in neon on a rooftop. I build desktop apps in Rust and train models in PyTorch. Every floor below is a project."></picture></a><a href="https://github.com/Abhay-coding/Velocity"><picture><source media="(prefers-color-scheme: light)" srcset="assets/velocity-day.svg"><img src="assets/velocity-night.svg" width="100%" align="top" alt="Velocity: finds any file from a few letters of its name. 76 ms median in an index of one million entries."></picture></a><a href="https://github.com/Abhay-coding/Habour"><picture><source media="(prefers-color-scheme: light)" srcset="assets/harbor-day.svg"><img src="assets/harbor-night.svg" width="100%" align="top" alt="Harbor: a home server that finds the cause of an outage before it restarts anything."></picture></a><a href="https://github.com/Abhay-coding/Screenward"><picture><source media="(prefers-color-scheme: light)" srcset="assets/screenward-day.svg"><img src="assets/screenward-night.svg" width="100%" align="top" alt="Screenward: new windows open on the monitor you are using."></picture></a><a href="https://github.com/Abhay-coding/RobustSER-Tiny"><picture><source media="(prefers-color-scheme: light)" srcset="assets/robustser-day.svg"><img src="assets/robustser-night.svg" width="100%" align="top" alt="RobustSER-Tiny: reads emotion in noisy speech. Training with noise raised macro F1 from 46% to 68% in a pilot."></picture></a><a href="https://github.com/Abhay-coding/Flappy_bird"><picture><source media="(prefers-color-scheme: light)" srcset="assets/flappy-day.svg"><img src="assets/flappy-night.svg" width="50%" align="top" alt="Flappy Bird DQN: an agent that taught itself to play. Best evaluation run 300."></picture></a><a href="https://github.com/Abhay-coding/FaceForge-GAN"><picture><source media="(prefers-color-scheme: light)" srcset="assets/faceforge-day.svg"><img src="assets/faceforge-night.svg" width="50%" align="top" alt="FaceForge GAN: one network paints faces, the other judges them."></picture></a><a href="https://github.com/Abhay-coding/GymVision"><picture><source media="(prefers-color-scheme: light)" srcset="assets/gymvision-day.svg"><img src="assets/gymvision-night.svg" width="50%" align="top" alt="GymVision: a webcam counts your reps and checks your form."></picture></a><a href="https://github.com/Abhay-coding/Explainable-ATS-Resume-Analyzer-with-Job-Match"><picture><source media="(prefers-color-scheme: light)" srcset="assets/resume-day.svg"><img src="assets/resume-night.svg" width="50%" align="top" alt="Resume analyzer: scores a resume against a job and says why."></picture></a><a href="https://github.com/Abhay-coding/RoadVision"><picture><source media="(prefers-color-scheme: light)" srcset="assets/roadvision-day.svg"><img src="assets/roadvision-night.svg" width="50%" align="top" alt="RoadVision: labels every pixel of a dashcam frame. Team project."></picture></a><a href="https://github.com/CV-Code-Vitals/Thermodynamic-Evolution-UCS503"><picture><source media="(prefers-color-scheme: light)" srcset="assets/thermo-day.svg"><img src="assets/thermo-night.svg" width="50%" align="top" alt="Thermodynamic Evolution: repairs broken commits in a sandbox. Team project."></picture></a><a href="https://github.com/Abhay-coding/Emergency_Response_System"><picture><source media="(prefers-color-scheme: light)" srcset="assets/campus-day.svg"><img src="assets/campus-night.svg" width="50%" align="top" alt="Campus Medical Assistance: help requests that survive going offline."></picture></a><a href="https://github.com/Abhay-coding/Peer-Share"><picture><source media="(prefers-color-scheme: light)" srcset="assets/peershare-day.svg"><img src="assets/peershare-night.svg" width="50%" align="top" alt="PeerShare: encrypted laptop-to-laptop file sharing without internet."></picture></a><a href="mailto:work.abhaykr@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/street-day.svg"><img src="assets/street-night.svg" width="100%" align="top" alt="Got something to build? Write to work.abhaykr@gmail.com"></picture></a></p>
 
-Want to work together or talk about a project? Email me at [work.abhaykr@gmail.com](mailto:work.abhaykr@gmail.com).
+### Building directory
 
-## Things you can run
+**Take something home**
+- **Velocity**: [download for Windows](https://github.com/Abhay-coding/Velocity/releases/latest) or read [how the 76 ms was measured](https://github.com/Abhay-coding/Velocity/blob/main/docs/benchmarks/2026-12-03-typing-debounce.md)
+- **Harbor**: [download the preview](https://github.com/Abhay-coding/Habour/releases/latest) or read [how it decides what to restart](https://github.com/Abhay-coding/Habour/blob/main/docs/autonomy.md). The dependency check is in the source and not yet in the download.
+- **Screenward**: [download for Windows 11](https://github.com/Abhay-coding/Screenward/releases/latest)
 
-<a href="https://github.com/Abhay-coding/Velocity">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/velocity-light.svg">
-    <img src="assets/velocity-dark.svg" width="100%" alt="Velocity: find any file on your PC from a few letters of its name. 76 ms median from last keystroke to results in an index of one million entries.">
-  </picture>
-</a>
+**Try it in your browser**
+- [GymVision](https://gym-vision-2026.netlify.app/), [Campus Medical](https://abhay-coding.github.io/Emergency_Response_System/medical.html) (dispatch is simulated) and [Thermodynamic Evolution](https://cv-code-vitals.github.io/Thermodynamic-Evolution-UCS503/)
 
-[Download for Windows](https://github.com/Abhay-coding/Velocity/releases/latest) · [How the 76 ms was measured](https://github.com/Abhay-coding/Velocity/blob/main/docs/benchmarks/2026-12-03-typing-debounce.md) · Rust, Slint
+**Read the fine print**
+- **RobustSER-Tiny**: 46.04% to 67.95% macro F1 on speech with 10 dB noise, the mean of three paired pilot runs. [Results and limits](https://github.com/Abhay-coding/RobustSER-Tiny#important-results)
+- **RoadVision** and **Thermodynamic Evolution** are team projects. On the second I worked on AWS deployment, the admin portal and sandbox security.
 
-<a href="https://github.com/Abhay-coding/Habour">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/harbor-light.svg">
-    <img src="assets/harbor-dark.svg" width="100%" alt="Harbor: a home server that finds the cause of an outage before it restarts anything.">
-  </picture>
-</a>
+**Out of office**
+- I send patches to open source tools, including [prek](https://github.com/j178/prek/pull/3207), [carapace](https://github.com/carapace-sh/carapace-bin/pull/4022) and the [AsyncAPI CLI](https://github.com/asyncapi/cli/pull/2387).
 
-[Download the preview](https://github.com/Abhay-coding/Habour/releases/latest) · [How it decides what to restart](https://github.com/Abhay-coding/Habour/blob/main/docs/autonomy.md) · Python, with an Android and iOS companion app. The dependency check shown here is in the source and not yet in the download.
-
-<a href="https://github.com/Abhay-coding/Screenward">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/screenward-light.svg">
-    <img src="assets/screenward-dark.svg" width="100%" alt="Screenward: new windows open on the monitor you are using.">
-  </picture>
-</a>
-
-[Download for Windows 11](https://github.com/Abhay-coding/Screenward/releases/latest) · [Source](https://github.com/Abhay-coding/Screenward) · Rust, native Windows APIs
-
-## Things I measured
-
-<a href="https://github.com/Abhay-coding/RobustSER-Tiny">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/robustser-light.svg">
-    <img src="assets/robustser-dark.svg" width="100%" alt="RobustSER-Tiny: adding noise during training raised macro F1 on 10 dB noisy speech from 46.04% to 67.95%, the mean of three paired pilot runs.">
-  </picture>
-</a>
-
-[Results, limits and method](https://github.com/Abhay-coding/RobustSER-Tiny#important-results) · PyTorch, Wav2Vec2
-
-## More to explore
-
-<a href="https://github.com/Abhay-coding/Flappy_bird"><picture><source media="(prefers-color-scheme: light)" srcset="assets/flappy-light.svg"><img src="assets/flappy-dark.svg" width="420" alt="Flappy Bird DQN: an agent learned to play over about 130,000 episodes. Its best evaluation run scored 300."></picture></a>
-<a href="https://github.com/Abhay-coding/FaceForge-GAN"><picture><source media="(prefers-color-scheme: light)" srcset="assets/faceforge-light.svg"><img src="assets/faceforge-dark.svg" width="420" alt="FaceForge GAN: two fully connected networks learned to draw faces. Shows real training outputs from epochs 1, 5 and 10."></picture></a>
-<a href="https://github.com/Abhay-coding/GymVision"><picture><source media="(prefers-color-scheme: light)" srcset="assets/gymvision-light.svg"><img src="assets/gymvision-dark.svg" width="420" alt="GymVision: a webcam counts your reps, checks your form and coaches you out loud."></picture></a>
-<a href="https://github.com/Abhay-coding/Explainable-ATS-Resume-Analyzer-with-Job-Match"><picture><source media="(prefers-color-scheme: light)" srcset="assets/resume-light.svg"><img src="assets/resume-dark.svg" width="420" alt="Resume analyzer: BERT compares a resume with a job post and explains every part of the score."></picture></a>
-<a href="https://github.com/Abhay-coding/RoadVision"><picture><source media="(prefers-color-scheme: light)" srcset="assets/roadvision-light.svg"><img src="assets/roadvision-dark.svg" width="420" alt="RoadVision: labels every pixel of a dashcam frame, then tests it in fog and rain. Team project."></picture></a>
-<a href="https://github.com/CV-Code-Vitals/Thermodynamic-Evolution-UCS503"><picture><source media="(prefers-color-scheme: light)" srcset="assets/thermodynamic-light.svg"><img src="assets/thermodynamic-dark.svg" width="420" alt="Thermodynamic Evolution: reads Git history and repairs code in a sandbox. Team project where I worked on AWS deployment, the admin portal and sandbox security."></picture></a>
-<a href="https://github.com/Abhay-coding/Emergency_Response_System"><picture><source media="(prefers-color-scheme: light)" srcset="assets/campus-light.svg"><img src="assets/campus-dark.svg" width="420" alt="Campus Medical Assistance: one-tap help requests that survive a dropped connection, with simulated dispatch."></picture></a>
-<a href="https://github.com/Abhay-coding/Peer-Share"><picture><source media="(prefers-color-scheme: light)" srcset="assets/peershare-light.svg"><img src="assets/peershare-dark.svg" width="420" alt="PeerShare: encrypted file sharing between paired laptops, no internet needed."></picture></a>
-
-Try them live: [Thermodynamic Evolution](https://cv-code-vitals.github.io/Thermodynamic-Evolution-UCS503/) · [Campus Medical](https://abhay-coding.github.io/Emergency_Response_System/medical.html) · [GymVision](https://gym-vision-2026.netlify.app/)
-
-I also send patches to open source tools, including [prek](https://github.com/j178/prek/pull/3207), [carapace](https://github.com/carapace-sh/carapace-bin/pull/4022) and the [AsyncAPI CLI](https://github.com/asyncapi/cli/pull/2387).
+Write to me at [work.abhaykr@gmail.com](mailto:work.abhaykr@gmail.com).
